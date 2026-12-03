@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10131d">
+  <title>THE JOURNEY — Jatuh, Bangkit, Terus Berjalan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="experience">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">✦</span> THE JOURNEY</div>
+      <div class="chapter" id="chapter">BAB 01 · LANGKAH PERTAMA</div>
+      <button class="sound-btn" id="soundBtn" aria-label="Aktifkan atau matikan suara">♪ <span id="soundLabel">Suara: Mati</span></button>
+    </header>
+
+    <section class="stage" id="stage" aria-label="Animasi perjalanan stickman">
+      <div class="sky-glow"></div>
+      <div class="sun"></div>
+      <div class="distant-hills"></div>
+      <div class="city">
+        <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+      </div>
+      <div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+      <div class="rain" id="rain"></div>
+      <div class="road">
+        <div class="road-line"></div>
+        <div class="road-edge"></div>
+      </div>
+      <div class="obstacles" id="obstacles">
+        <div class="obstacle hole" id="hole"><span></span></div>
+        <div class="obstacle barrier" id="barrier"><b>TERTUTUP</b></div>
+        <div class="obstacle hill" id="hill"></div>
+      </div>
+
+      <div class="job-sign" id="jobSign">
+        <strong>LOWONGAN KERJA</strong>
+        <small>Kesempatan terbuka</small>
+        <span>→</span>
+      </div>
+      <div class="rejection" id="rejection">MOHON MAAF,<br>ANDA BELUM LOLOS</div>
+      <div class="briefcase" id="briefcase">✉</div>
+      <div class="light-at-end" id="lightAtEnd"></div>
+
+      <div class="stickman" id="stickman">
+        <div class="bag"><span></span></div>
+        <div class="head"><i></i></div>
+        <div class="body"></div>
+        <div class="arm arm-back"></div>
+        <div class="arm arm-front"></div>
+        <div class="leg leg-back"></div>
+        <div class="leg leg-front"></div>
+      </div>
+
+      <div class="thought" id="thought">Aku harus mulai melangkah.</div>
+      <div class="scene-caption">
+        <span id="sceneTitle">SEMUA PERJALANAN DIMULAI DARI SATU LANGKAH</span>
+        <p id="sceneText">Dia belum tahu apa yang menunggunya di depan.</p>
+      </div>
+      <div class="progress-wrap"><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div><span id="progressText">0%</span></div>
+    </section>
+
+    <section class="story-panel">
+      <div class="story-copy">
+        <div class="eyebrow" id="eyebrow">SEBUAH PERJALANAN HIDUP</div>
+        <h1 id="storyTitle">Terus berjalan,<br><em>meski belum tahu arah.</em></h1>
+        <p id="storyBody">Ada hari ketika semuanya terasa mungkin. Ada hari ketika satu langkah saja terasa begitu berat. Tapi perjalanan ini belum selesai.</p>
+      </div>
+      <div class="controls">
+        <button class="primary-btn" id="startBtn">Mulai perjalanan <span>↗</span></button>
+        <button class="text-btn" id="restartBtn">↻ Ulangi cerita</button>
+        <div class="control-hint">Gunakan tombol mulai untuk menjalankan cerita</div>
+      </div>
+    </section>
+    <footer><span>SEBUAH CERITA TENTANG BERTAHAN</span><span>JATUH ≠ SELESAI</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
